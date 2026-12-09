@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1827958813603102720",
+    "conversation_id": "2115009065017565216",
+    "created_at": "2026-10-27T09:13:50.000Z",
+    "display_text_range": [
+      0,
+      128
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T10:13:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115009065017565216"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "359348018",
+          "start": 3,
+          "username": "PriseTwinkle"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115009065017565216",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114931762509885715",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @PriseTwinkle: 跨性别者不是恋童癖者😡\n跨性别者不是诱导者😡\n跨性别者不是掠夺者😡\n跨性别者不是恐怖分子😡\n跨性别者不是精神病患者😡\n跨性别者不是一种潮流😡\n跨性别者不是一种政治意识形态😡\n跨性别者不是一种社会传染😡\n跨性别者不是………"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1827958813603102720",
+        "conversation_id": "2115009065017565216",
+        "created_at": "2026-10-27T09:13:50.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T10:13:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115009065017565216"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "359348018",
+              "start": 3,
+              "username": "PriseTwinkle"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115009065017565216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114931762509885715",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @PriseTwinkle: 跨性别者不是恋童癖者😡\n跨性别者不是诱导者😡\n跨性别者不是掠夺者😡\n跨性别者不是恐怖分子😡\n跨性别者不是精神病患者😡\n跨性别者不是一种潮流😡\n跨性别者不是一种政治意识形态😡\n跨性别者不是一种社会传染😡\n跨性别者不是………"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "359348018",
+        "conversation_id": "2114931762509885715",
+        "created_at": "2026-10-27T04:06:40.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T05:06:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114931762509885715"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114931762509885715",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "跨性别者不是恋童癖者😡\n跨性别者不是诱导者😡\n跨性别者不是掠夺者😡\n跨性别者不是恐怖分子😡\n跨性别者不是精神病患者😡\n跨性别者不是一种潮流😡\n跨性别者不是一种政治意识形态😡\n跨性别者不是一种社会传染😡\n跨性别者不是……\n\n跨性别者是音乐家、律师、科学家、医生、水管工、机械师、电工、卡车司机、护士、厨师、退伍军人、妻子、丈夫……🥰\n\n他们是你的儿子、女儿、妈妈、爸爸、叔叔、堂亲、邻居和朋友……😸\n\n跨性别者只是和你一样的人。😢🥺🥺\n\n我们有希望、梦想、恐惧、疑虑和情感。我们只想平静地过自己的生活，并感到快乐。😞😞\n\n就像你一样。♥️"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1276,
+          "like_count": 74,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "跨性别者不是恋童癖者😡\n跨性别者不是诱导者😡\n跨性别者不是掠夺者😡\n跨性别者不是恐怖分子😡\n跨性别者不是精神病患者😡\n跨性别者不是一种潮流😡\n跨性别者不是一种政治意识形态😡\n跨性别者不是一种社会传染😡\n跨性别者不是……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T06:39:04.000Z",
+        "description": "爱我的好姐（杂）姐（鱼）@ogsa1687497\nmtf/hrt2026.3.26/半家长党/福瑞控/arc phi 冰与火 战雷/见证退避/查成分回fo/恋痛m   小号@lckmtfdesuver2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "ogsa1687497"
+              },
+              {
+                "end": 101,
+                "start": 86,
+                "username": "lckmtfdesuver2"
+              }
+            ]
+          }
+        },
+        "id": "1827958813603102720",
+        "is_identity_verified": false,
+        "location": "-14cm",
+        "most_recent_tweet_id": "2115009065017565216",
+        "name": "Caelia🍥",
+        "pinned_tweet_id": "2092242179679035787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827958813603102720/1773485983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056692984549433344/ErO8uC8v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1834,
+          "following_count": 1611,
+          "like_count": 8564,
+          "listed_count": 1,
+          "media_count": 117,
+          "tweet_count": 3277
+        },
+        "url": "",
+        "username": "lckmtfdesu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-08-21T12:38:01.000Z",
+        "description": "|13岁 | 8年级 | 初三生| 泛性恋？跨圈最小? \n|无证小药娘 | 🍥2026.4.7🏳️‍⚧️\n|从小想做个女孩子 | 已炸柜 | 半家长党🫤\n|喜欢折腾电子设备| ❌ 💊&🔪\n|喜欢我的话点个关注吧🥺 求求你了~\n|@mtf_yunxi😘|兼@UnkXyn| http://t.co/UJqkuwC32k",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 124,
+                "start": 114,
+                "username": "mtf_yunxi"
+              },
+              {
+                "end": 134,
+                "start": 127,
+                "username": "UnkXyn"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/yunguang2",
+                "end": 158,
+                "expanded_url": "http://ngl.link/yunguang2",
+                "start": 136,
+                "url": "http://t.co/UJqkuwC32k"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/PriseTwinkle",
+                "end": 23,
+                "expanded_url": "http://telegram.me/PriseTwinkle",
+                "start": 0,
+                "url": "https://t.co/RdYPq58Orc"
+              }
+            ]
+          }
+        },
+        "id": "359348018",
+        "is_identity_verified": false,
+        "location": "湖北省孝感市汉川市",
+        "most_recent_tweet_id": "2114931762509885715",
+        "name": "芸yyyyy光酱 🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/359348018/1786974069",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093888803337613312/mWEwFCzR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9503,
+          "following_count": 95,
+          "like_count": 703,
+          "listed_count": 158,
+          "media_count": 144,
+          "tweet_count": 1982
+        },
+        "url": "https://t.co/RdYPq58Orc",
+        "username": "PriseTwinkle",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

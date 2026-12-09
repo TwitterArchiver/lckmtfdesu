@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1827958813603102720",
+    "conversation_id": "2109520384886468726",
+    "created_at": "2026-10-12T05:43:47.000Z",
+    "display_text_range": [
+      0,
+      128
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T06:43:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109520384886468726"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1907031442103943168",
+          "start": 3,
+          "username": "hoshinemu123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109520384886468726",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109294493078024202",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hoshinemu123: ⚠️以下内容仅建议术娘阅读，旁人在其中受到伤害眠子概不负责。⚠️\n\n关于术后如何在网络争论中确立生理性别：\n\n1，首先你的生理性别是女，毋庸置疑。\n2，别人说“你为什么是女”的时候，回答“以外生殖器结构决定生理性别”。…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1827958813603102720",
+        "conversation_id": "2109520384886468726",
+        "created_at": "2026-10-12T05:43:47.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T06:43:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109520384886468726"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1907031442103943168",
+              "start": 3,
+              "username": "hoshinemu123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109520384886468726",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109294493078024202",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hoshinemu123: ⚠️以下内容仅建议术娘阅读，旁人在其中受到伤害眠子概不负责。⚠️\n\n关于术后如何在网络争论中确立生理性别：\n\n1，首先你的生理性别是女，毋庸置疑。\n2，别人说“你为什么是女”的时候，回答“以外生殖器结构决定生理性别”。…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1907031442103943168",
+        "conversation_id": "2109294493078024202",
+        "created_at": "2026-10-11T14:46:10.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:46:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109294493078024202"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109294493078024202",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "⚠️以下内容仅建议术娘阅读，旁人在其中受到伤害眠子概不负责。⚠️\n\n关于术后如何在网络争论中确立生理性别：\n\n1，首先你的生理性别是女，毋庸置疑。\n2，别人说“你为什么是女”的时候，回答“以外生殖器结构决定生理性别”。\n3，别人说“你没有卵巢，没有子宫，染色体是XY”时候，你回复“医学鉴定时，外生殖器结构明确时，只通过外生殖器结构确定生理性别。”\n4，别人说“凭什么你只有批，也可以被鉴定为生理性别女时候”，你说“这样的鉴定的标准是明确且合理的。你又想按照外生殖器鉴定，又想按照子宫卵巢鉴定，又想按照染色体鉴定，你要弄出来8个生理性别来吗？”\n5，别人说“假如有个人染色体是XY，有睾丸，但有批”这一类特殊情况的时候，坚持“以外生殖器结构确定性别”的原则。她有批，那么从出生到现在的生理性别鉴定为女。如果发现了这种发育异常的情况，决定做男的，那就手术造个几把出来，此时生理性别为男。否则无论是切掉了肚里的睾丸，还是维持原状，有批，生理性别就是女的。\n6，至于染色体，医学上不靠这个判断性别的。基因是能拿来看还是拿来用啊？\n7，记得坚持以外生殖器结构判断生理性别的原则。\n8，对面再胡搅蛮缠那就叫ta滚。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 6248,
+          "like_count": 165,
+          "quote_count": 2,
+          "reply_count": 17,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "⚠️以下内容仅建议术娘阅读，旁人在其中受到伤害眠子概不负责。⚠️\n\n关于术后如何在网络争论中确立生理性别：\n\n1，首先你的生理性别是女，毋庸置疑。\n2，别人说“你为什么是女”的时候，回答“以外生殖器结构决定生理性别”。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T06:39:04.000Z",
+        "description": "爱我的好姐（杂）姐（鱼）@ogsa1687497\nmtf/hrt2026.3.26/半家长党/福瑞控/arc phi 冰与火 战雷/见证退避/查成分回fo/恋痛m   小号@lckmtfdesuver2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "ogsa1687497"
+              },
+              {
+                "end": 101,
+                "start": 86,
+                "username": "lckmtfdesuver2"
+              }
+            ]
+          }
+        },
+        "id": "1827958813603102720",
+        "is_identity_verified": false,
+        "location": "-14cm",
+        "most_recent_tweet_id": "2109520384886468726",
+        "name": "Caelia🍥",
+        "pinned_tweet_id": "2092242179679035787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827958813603102720/1773485983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056692984549433344/ErO8uC8v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1829,
+          "following_count": 1601,
+          "like_count": 8364,
+          "listed_count": 2,
+          "media_count": 115,
+          "tweet_count": 3210
+        },
+        "url": "",
+        "username": "lckmtfdesu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-01T11:25:12.000Z",
+        "description": "梦想是成为女侠客。\n“我曾淋我来时雪，亦将长歌去时晖……”\n星眠的生活号，不定期推音乐＆美术作品。可以问我虚拟歌姬与音乐制作相关的事情，这方面我了解的比较多。古风狂热爱好者，音乐策划&末流词作，汉服袍子。隐居宣州，长三角随机出没。没更新推文是因为我现实里活得很好。\n头像画师：飞鸟壹号机；主页头图：Z6",
+        "id": "1907031442103943168",
+        "is_identity_verified": false,
+        "location": "修仙界",
+        "most_recent_tweet_id": "2109327160867688473",
+        "name": "星眠子",
+        "pinned_tweet_id": "2103698817036243164",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907031442103943168/1744992762",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907031660929118208/sNlrsVC3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5555,
+          "following_count": 3367,
+          "like_count": 5072,
+          "listed_count": 9,
+          "media_count": 1089,
+          "tweet_count": 11950
+        },
+        "url": "",
+        "username": "hoshinemu123",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109740124020088832"
+      ],
+      "media_source_tweet_id": [
+        "2109740187312128162"
+      ]
+    },
+    "author_id": "1827958813603102720",
+    "conversation_id": "2110160376038096911",
+    "created_at": "2026-10-14T00:06:53.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T01:06:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110160376038096911"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1929798380240465921",
+          "start": 3,
+          "username": "AacerF59616"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bacsN80em7",
+          "end": 139,
+          "expanded_url": "https://x.com/AacerF59616/status/2109740187312128162/photo/1",
+          "media_key": "3_2109740124020088832",
+          "start": 116,
+          "url": "https://t.co/bacsN80em7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110160376038096911",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109740124020088832"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109740187312128162",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AacerF59616: 我有个朋友，半年前认识时她还是男娘，8月初她开始GAHT了。刚刚我问她用的什么方案，她说5倍凝胶，一次5泵，一天两次，折算了一下相当于37.5mg/天。我问谁告诉她的这种损招，她来句“糖商说的”… https://t.co/bacsN80em7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2780,
+        "media_key": "3_2109740124020088832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdNdwSbIAAXH4J.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109740124020088832"
+          ],
+          "media_source_tweet_id": [
+            "2109740187312128162"
+          ]
+        },
+        "author_id": "1827958813603102720",
+        "conversation_id": "2110160376038096911",
+        "created_at": "2026-10-14T00:06:53.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T01:06:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110160376038096911"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1929798380240465921",
+              "start": 3,
+              "username": "AacerF59616"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bacsN80em7",
+              "end": 139,
+              "expanded_url": "https://x.com/AacerF59616/status/2109740187312128162/photo/1",
+              "media_key": "3_2109740124020088832",
+              "start": 116,
+              "url": "https://t.co/bacsN80em7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110160376038096911",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109740124020088832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109740187312128162",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AacerF59616: 我有个朋友，半年前认识时她还是男娘，8月初她开始GAHT了。刚刚我问她用的什么方案，她说5倍凝胶，一次5泵，一天两次，折算了一下相当于37.5mg/天。我问谁告诉她的这种损招，她来句“糖商说的”… https://t.co/bacsN80em7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109740124020088832"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2109740187312128162",
+        "created_at": "2026-10-12T20:17:12.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T21:17:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109740187312128162"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bacsN80em7",
+              "end": 121,
+              "expanded_url": "https://x.com/AacerF59616/status/2109740187312128162/photo/1",
+              "media_key": "3_2109740124020088832",
+              "start": 98,
+              "url": "https://t.co/bacsN80em7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109740187312128162",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109740124020088832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我有个朋友，半年前认识时她还是男娘，8月初她开始GAHT了。刚刚我问她用的什么方案，她说5倍凝胶，一次5泵，一天两次，折算了一下相当于37.5mg/天。我问谁告诉她的这种损招，她来句“糖商说的”\n\n是真的想骂人了，你们有些卖糖的不懂能不能别瞎几把教人家咋搞，5倍凝胶一天让人家按10泵来，还是说单纯想让人家抹多点消耗快方便找你们回购啊，真坏吧"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 25,
+          "impression_count": 17108,
+          "like_count": 95,
+          "quote_count": 3,
+          "reply_count": 13,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我有个朋友，半年前认识时她还是男娘，8月初她开始GAHT了。刚刚我问她用的什么方案，她说5倍凝胶，一次5泵，一天两次，折算了一下相当于37.5mg/天。我问谁告诉她的这种损招，她来句“糖商说的” https://t.co/bacsN80em7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T06:39:04.000Z",
+        "description": "爱我的好姐（杂）姐（鱼）@ogsa1687497\nmtf/hrt2026.3.26/半家长党/福瑞控/arc phi 冰与火 战雷/见证退避/查成分回fo/恋痛m   小号@lckmtfdesuver2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "ogsa1687497"
+              },
+              {
+                "end": 101,
+                "start": 86,
+                "username": "lckmtfdesuver2"
+              }
+            ]
+          }
+        },
+        "id": "1827958813603102720",
+        "is_identity_verified": false,
+        "location": "-14cm",
+        "most_recent_tweet_id": "2110160376038096911",
+        "name": "Caelia🍥",
+        "pinned_tweet_id": "2092242179679035787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827958813603102720/1773485983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056692984549433344/ErO8uC8v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1837,
+          "following_count": 1609,
+          "like_count": 8369,
+          "listed_count": 2,
+          "media_count": 116,
+          "tweet_count": 3217
+        },
+        "url": "",
+        "username": "lckmtfdesu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2110107938795012604",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3561,
+          "following_count": 1064,
+          "like_count": 8319,
+          "listed_count": 1,
+          "media_count": 764,
+          "tweet_count": 4063
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

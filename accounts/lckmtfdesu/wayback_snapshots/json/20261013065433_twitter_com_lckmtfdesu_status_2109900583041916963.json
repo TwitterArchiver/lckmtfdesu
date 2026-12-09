@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1827958813603102720",
+    "conversation_id": "2109714007917523090",
+    "created_at": "2026-10-13T06:54:33.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T07:54:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109900583041916963"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1699985068721082368",
+          "start": 0,
+          "username": "Welt28Xt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109900583041916963",
+    "in_reply_to_user_id": "1699985068721082368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109714007917523090",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Welt28Xt 乌鲁鲁来的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109713968570753024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUc1rTpW4AAI5L1.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109713968629506048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUc1rT3XYAAER5j.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109713968591720448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUc1rTuW0AAFLxg.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109713968658837505",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUc1rT-W8AEDTIX.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1827958813603102720",
+        "conversation_id": "2109714007917523090",
+        "created_at": "2026-10-13T06:54:33.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T07:54:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109900583041916963"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1699985068721082368",
+              "start": 0,
+              "username": "Welt28Xt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109900583041916963",
+        "in_reply_to_user_id": "1699985068721082368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109714007917523090",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Welt28Xt 乌鲁鲁来的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109713968570753024",
+            "3_2109713968629506048",
+            "3_2109713968591720448",
+            "3_2109713968658837505"
+          ]
+        },
+        "author_id": "1699985068721082368",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109714007917523090",
+        "created_at": "2026-10-12T18:33:10.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T19:33:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109714007917523090"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7YXUUfWAkC",
+              "end": 31,
+              "expanded_url": "https://x.com/Welt28Xt/status/2109714007917523090/photo/1",
+              "media_key": "3_2109713968570753024",
+              "start": 8,
+              "url": "https://t.co/7YXUUfWAkC"
+            },
+            {
+              "display_url": "pic.x.com/7YXUUfWAkC",
+              "end": 31,
+              "expanded_url": "https://x.com/Welt28Xt/status/2109714007917523090/photo/1",
+              "media_key": "3_2109713968629506048",
+              "start": 8,
+              "url": "https://t.co/7YXUUfWAkC"
+            },
+            {
+              "display_url": "pic.x.com/7YXUUfWAkC",
+              "end": 31,
+              "expanded_url": "https://x.com/Welt28Xt/status/2109714007917523090/photo/1",
+              "media_key": "3_2109713968591720448",
+              "start": 8,
+              "url": "https://t.co/7YXUUfWAkC"
+            },
+            {
+              "display_url": "pic.x.com/7YXUUfWAkC",
+              "end": 31,
+              "expanded_url": "https://x.com/Welt28Xt/status/2109714007917523090/photo/1",
+              "media_key": "3_2109713968658837505",
+              "start": 8,
+              "url": "https://t.co/7YXUUfWAkC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109714007917523090",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109713968570753024"
+          },
+          {
+            "media_key": "3_2109713968629506048"
+          },
+          {
+            "media_key": "3_2109713968591720448"
+          },
+          {
+            "media_key": "3_2109713968658837505"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3981,
+          "like_count": 19,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "注：看头像背景 https://t.co/7YXUUfWAkC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T06:39:04.000Z",
+        "description": "爱我的好姐（杂）姐（鱼）@ogsa1687497\nmtf/hrt2026.3.26/半家长党/福瑞控/arc phi 冰与火 战雷/见证退避/查成分回fo/恋痛m   小号@lckmtfdesuver2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "ogsa1687497"
+              },
+              {
+                "end": 101,
+                "start": 86,
+                "username": "lckmtfdesuver2"
+              }
+            ]
+          }
+        },
+        "id": "1827958813603102720",
+        "is_identity_verified": false,
+        "location": "-14cm",
+        "most_recent_tweet_id": "2109900583041916963",
+        "name": "Caelia🍥",
+        "pinned_tweet_id": "2092242179679035787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827958813603102720/1773485983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056692984549433344/ErO8uC8v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1832,
+          "following_count": 1603,
+          "like_count": 8367,
+          "listed_count": 2,
+          "media_count": 115,
+          "tweet_count": 3213
+        },
+        "url": "",
+        "username": "lckmtfdesu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-08T03:16:52.000Z",
+        "description": "17岁在美宾洲男高/德拉无疑是美味的😋/战雷elb🇷🇺/apex/kards/崩/舟/洲/BF/卡丘\n精罗，但是罗斯也是罗，绿罗也是罗，萝卜也是罗（\n蓝标会回fo的，或者私信。鉴证打咩",
+        "id": "1699985068721082368",
+        "is_identity_verified": false,
+        "location": "凡爾登，378號高地陣地，1916",
+        "most_recent_tweet_id": "2109880605374849138",
+        "name": "𝑇𝑦𝑟 𝑉𝑜𝑛 𝑊𝑒𝑙𝑡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1699985068721082368/1772490472",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061669969558147072/IWw1uzlk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2104,
+          "following_count": 591,
+          "like_count": 15965,
+          "listed_count": 5,
+          "media_count": 1872,
+          "tweet_count": 11667
+        },
+        "url": "",
+        "username": "Welt28Xt",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

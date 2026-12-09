@@ -1,0 +1,188 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1827958813603102720",
+    "conversation_id": "2109401542436733137",
+    "created_at": "2026-10-11T22:01:59.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T23:01:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109404170663141741"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2109404170663141741",
+    "in_reply_to_user_id": "1827958813603102720",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {},
+      "text": "三、\n上了小学，依旧是无所适从。我无法融入男孩子们。他们打打闹闹，我并不喜欢。但是，作为一个能够处理好人际关系的＂乖儿子＂，我必须试着去融入他们。当时我以为，＂野蛮＂就是男孩子气的表现。于是我开始拙劣地、极端地模仿，乃至于去打架、打女同学。爸爸，你觉得这匪夷所思吗？是的，这就是匪夷所思。对那时的我来说，匪夷所思的野蛮，就是我认知中的＂男孩子气＂的最佳体现。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109401546824065309",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "三、"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1827958813603102720",
+        "conversation_id": "2109401542436733137",
+        "created_at": "2026-10-11T22:01:59.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T23:01:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109404170663141741"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109404170663141741",
+        "in_reply_to_user_id": "1827958813603102720",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {},
+          "text": "三、\n上了小学，依旧是无所适从。我无法融入男孩子们。他们打打闹闹，我并不喜欢。但是，作为一个能够处理好人际关系的＂乖儿子＂，我必须试着去融入他们。当时我以为，＂野蛮＂就是男孩子气的表现。于是我开始拙劣地、极端地模仿，乃至于去打架、打女同学。爸爸，你觉得这匪夷所思吗？是的，这就是匪夷所思。对那时的我来说，匪夷所思的野蛮，就是我认知中的＂男孩子气＂的最佳体现。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109401546824065309",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "三、"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1827958813603102720",
+        "conversation_id": "2109401542436733137",
+        "created_at": "2026-10-11T21:51:34.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T22:51:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109401546824065309"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109401546824065309",
+        "in_reply_to_user_id": "1827958813603102720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "二、\n我仍然记得在小时候（三岁？ 四岁？ 五岁？我无从考证。我无心考证。），我爸为了整盅，给我穿上了连衣裙。洋红色，很合身，一清二楚，历历在目。我笨拙地转着圈，手臂开合，试图模仿我认为的舞蹈。当时我有种奇妙的感觉，不同于被批＂娘娘腔＂的羞耻与逃避，而是……一种温暖， 一种熟悉的感觉。这种感觉将会延续多年，直到我确认了自己的trans倾向，历久弥新。后来我知道了，这是认同。爸爸，你也许会以为我演得很入迷。可是，我就是戏中人啊。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109401542436733137",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "二、\n我仍然记得在小时候（三岁？ 四岁？ 五岁？我无从考证。我无心考证。），我爸为了整盅，给我穿上了连衣裙。洋红色，很合身，一清二楚，历历在目。我笨拙地转着圈，手臂开合，试图模仿我认为的舞蹈。当时我有种奇妙的感觉，不同于被批＂娘娘腔＂的羞耻与逃避，而是……一种温暖，"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T06:39:04.000Z",
+        "description": "爱我的好姐（杂）姐（鱼）@ogsa1687497\nmtf/hrt2026.3.26/半家长党/福瑞控/arc phi 冰与火 战雷/见证退避/查成分回fo/恋痛m   小号@lckmtfdesuver2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "ogsa1687497"
+              },
+              {
+                "end": 101,
+                "start": 86,
+                "username": "lckmtfdesuver2"
+              }
+            ]
+          }
+        },
+        "id": "1827958813603102720",
+        "is_identity_verified": false,
+        "location": "-14cm",
+        "most_recent_tweet_id": "2109404170663141741",
+        "name": "Caelia🍥",
+        "pinned_tweet_id": "2092242179679035787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827958813603102720/1773485983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056692984549433344/ErO8uC8v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1830,
+          "following_count": 1601,
+          "like_count": 8356,
+          "listed_count": 2,
+          "media_count": 115,
+          "tweet_count": 3193
+        },
+        "url": "",
+        "username": "lckmtfdesu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

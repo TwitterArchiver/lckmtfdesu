@@ -1,0 +1,399 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111779654864637952",
+        "3_2111779663764926464",
+        "3_2111779671637639168"
+      ],
+      "media_source_tweet_id": [
+        "2111779678168179148",
+        "2111779678168179148",
+        "2111779678168179148"
+      ]
+    },
+    "author_id": "1827958813603102720",
+    "conversation_id": "2111954215732208025",
+    "created_at": "2026-10-18T22:54:57.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T23:54:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111954215732208025"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1543753719451242496",
+          "start": 3,
+          "username": "4x_n2ym3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5cQiURuMTq",
+          "end": 84,
+          "expanded_url": "https://x.com/4x_n2ym3/status/2111779678168179148/photo/1",
+          "media_key": "3_2111779654864637952",
+          "start": 61,
+          "url": "https://t.co/5cQiURuMTq"
+        },
+        {
+          "display_url": "pic.x.com/5cQiURuMTq",
+          "end": 84,
+          "expanded_url": "https://x.com/4x_n2ym3/status/2111779678168179148/photo/1",
+          "media_key": "3_2111779663764926464",
+          "start": 61,
+          "url": "https://t.co/5cQiURuMTq"
+        },
+        {
+          "display_url": "pic.x.com/5cQiURuMTq",
+          "end": 84,
+          "expanded_url": "https://x.com/4x_n2ym3/status/2111779678168179148/photo/1",
+          "media_key": "3_2111779671637639168",
+          "start": 61,
+          "url": "https://t.co/5cQiURuMTq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111954215732208025",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111779654864637952"
+      },
+      {
+        "media_key": "3_2111779663764926464"
+      },
+      {
+        "media_key": "3_2111779671637639168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111779678168179148",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @4x_n2ym3: 二补\n这不只是学生的一时兴起\n是学校长期无视学生感受\n学生合理的诉求无果\n忍无可忍给出的反馈 https://t.co/5cQiURuMTq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3274,
+        "media_key": "3_2111779654864637952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6MaEwakAAwc0G.jpg",
+        "width": 1839
+      },
+      {
+        "height": 3278,
+        "media_key": "3_2111779663764926464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6Mal6aMAAm0Sy.jpg",
+        "width": 1838
+      },
+      {
+        "height": 2954,
+        "media_key": "3_2111779671637639168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6MbDPaQAALiSR.jpg",
+        "width": 1841
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111779654864637952",
+            "3_2111779663764926464",
+            "3_2111779671637639168"
+          ],
+          "media_source_tweet_id": [
+            "2111779678168179148",
+            "2111779678168179148",
+            "2111779678168179148"
+          ]
+        },
+        "author_id": "1827958813603102720",
+        "conversation_id": "2111954215732208025",
+        "created_at": "2026-10-18T22:54:57.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T23:54:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111954215732208025"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1543753719451242496",
+              "start": 3,
+              "username": "4x_n2ym3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5cQiURuMTq",
+              "end": 84,
+              "expanded_url": "https://x.com/4x_n2ym3/status/2111779678168179148/photo/1",
+              "media_key": "3_2111779654864637952",
+              "start": 61,
+              "url": "https://t.co/5cQiURuMTq"
+            },
+            {
+              "display_url": "pic.x.com/5cQiURuMTq",
+              "end": 84,
+              "expanded_url": "https://x.com/4x_n2ym3/status/2111779678168179148/photo/1",
+              "media_key": "3_2111779663764926464",
+              "start": 61,
+              "url": "https://t.co/5cQiURuMTq"
+            },
+            {
+              "display_url": "pic.x.com/5cQiURuMTq",
+              "end": 84,
+              "expanded_url": "https://x.com/4x_n2ym3/status/2111779678168179148/photo/1",
+              "media_key": "3_2111779671637639168",
+              "start": 61,
+              "url": "https://t.co/5cQiURuMTq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111954215732208025",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111779654864637952"
+          },
+          {
+            "media_key": "3_2111779663764926464"
+          },
+          {
+            "media_key": "3_2111779671637639168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111779678168179148",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @4x_n2ym3: 二补\n这不只是学生的一时兴起\n是学校长期无视学生感受\n学生合理的诉求无果\n忍无可忍给出的反馈 https://t.co/5cQiURuMTq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111779654864637952",
+            "3_2111779663764926464",
+            "3_2111779671637639168"
+          ]
+        },
+        "author_id": "1543753719451242496",
+        "conversation_id": "2111779678168179148",
+        "created_at": "2026-10-18T11:21:24.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:21:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111779678168179148"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5cQiURuMTq",
+              "end": 70,
+              "expanded_url": "https://x.com/4x_n2ym3/status/2111779678168179148/photo/1",
+              "media_key": "3_2111779654864637952",
+              "start": 47,
+              "url": "https://t.co/5cQiURuMTq"
+            },
+            {
+              "display_url": "pic.x.com/5cQiURuMTq",
+              "end": 70,
+              "expanded_url": "https://x.com/4x_n2ym3/status/2111779678168179148/photo/1",
+              "media_key": "3_2111779663764926464",
+              "start": 47,
+              "url": "https://t.co/5cQiURuMTq"
+            },
+            {
+              "display_url": "pic.x.com/5cQiURuMTq",
+              "end": 70,
+              "expanded_url": "https://x.com/4x_n2ym3/status/2111779678168179148/photo/1",
+              "media_key": "3_2111779671637639168",
+              "start": 47,
+              "url": "https://t.co/5cQiURuMTq"
+            },
+            {
+              "display_url": "x.com/4x_n2ym3/statu…",
+              "end": 94,
+              "expanded_url": "https://twitter.com/4x_n2ym3/status/2111751642420781471",
+              "start": 71,
+              "url": "https://t.co/n4dGci9i1S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111779678168179148",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111779654864637952"
+          },
+          {
+            "media_key": "3_2111779663764926464"
+          },
+          {
+            "media_key": "3_2111779671637639168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 518,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111751642420781471",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "二补\n这不只是学生的一时兴起\n是学校长期无视学生感受\n学生合理的诉求无果\n忍无可忍给出的反馈 https://t.co/5cQiURuMTq https://t.co/n4dGci9i1S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T06:39:04.000Z",
+        "description": "爱我的好姐（杂）姐（鱼）@ogsa1687497\nmtf/hrt2026.3.26/半家长党/福瑞控/arc phi 冰与火 战雷/见证退避/查成分回fo/恋痛m   小号@lckmtfdesuver2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "ogsa1687497"
+              },
+              {
+                "end": 101,
+                "start": 86,
+                "username": "lckmtfdesuver2"
+              }
+            ]
+          }
+        },
+        "id": "1827958813603102720",
+        "is_identity_verified": false,
+        "location": "-14cm",
+        "most_recent_tweet_id": "2111954215732208025",
+        "name": "Caelia🍥",
+        "pinned_tweet_id": "2092242179679035787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827958813603102720/1773485983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056692984549433344/ErO8uC8v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1840,
+          "following_count": 1613,
+          "like_count": 8428,
+          "listed_count": 1,
+          "media_count": 116,
+          "tweet_count": 3231
+        },
+        "url": "",
+        "username": "lckmtfdesu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-04T00:29:15.000Z",
+        "description": "赛博社恐/08 沪/性别不明/含糖25.08/目前使用gnrha/明日方舟摆烂玩家/arcaea7.0享受中/maimai有点菜/chunithm没瓶颈/间歇性潜水/99.99%回fo/备用号@�����",
+        "id": "1543753719451242496",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2111887771959005665",
+        "name": "4x.n2ym3_酵素",
+        "pinned_tweet_id": "2100072181577257039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1543753719451242496/1765199277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103482814536839168/56s_hSl7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1116,
+          "following_count": 3704,
+          "like_count": 3866,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 1024
+        },
+        "url": "",
+        "username": "4x_n2ym3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

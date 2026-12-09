@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1827958813603102720",
+    "conversation_id": "2112991918795952365",
+    "created_at": "2026-10-23T13:44:05.000Z",
+    "display_text_range": [
+      26,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T14:44:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113627521833210150"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1477257510482739202",
+          "start": 0,
+          "username": "iLoveChinaNNo1"
+        },
+        {
+          "end": 25,
+          "id": "1699985068721082368",
+          "start": 16,
+          "username": "Welt28Xt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113627521833210150",
+    "in_reply_to_user_id": "1477257510482739202",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113604146192687230",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@iLoveChinaNNo1 @Welt28Xt 包里没带全家福导致的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2113604136528973824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVUHw4mbEAAw8CB.jpg",
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1827958813603102720",
+        "conversation_id": "2112991918795952365",
+        "created_at": "2026-10-23T13:44:05.000Z",
+        "display_text_range": [
+          26,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T14:44:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113627521833210150"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1477257510482739202",
+              "start": 0,
+              "username": "iLoveChinaNNo1"
+            },
+            {
+              "end": 25,
+              "id": "1699985068721082368",
+              "start": 16,
+              "username": "Welt28Xt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113627521833210150",
+        "in_reply_to_user_id": "1477257510482739202",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113604146192687230",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@iLoveChinaNNo1 @Welt28Xt 包里没带全家福导致的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113604136528973824"
+          ]
+        },
+        "author_id": "1477257510482739202",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112991918795952365",
+        "created_at": "2026-10-23T12:11:11.000Z",
+        "display_text_range": [
+          22,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T13:11:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113604146192687230"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1699985068721082368",
+              "start": 0,
+              "username": "Welt28Xt"
+            },
+            {
+              "end": 21,
+              "id": "1827958813603102720",
+              "start": 10,
+              "username": "lckmtfdesu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2NelXRSuPw",
+              "end": 74,
+              "expanded_url": "https://x.com/iLoveChinaNNo1/status/2113604146192687230/photo/1",
+              "media_key": "3_2113604136528973824",
+              "start": 51,
+              "url": "https://t.co/2NelXRSuPw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113604146192687230",
+        "in_reply_to_user_id": "1699985068721082368",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113604136528973824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 36,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113076826113286260",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Welt28Xt @lckmtfdesu 悲报：岑柏（乌鲁鲁）老师疑似出局了，人类阵营痛失一员大将 https://t.co/2NelXRSuPw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T06:39:04.000Z",
+        "description": "爱我的好姐（杂）姐（鱼）@ogsa1687497\nmtf/hrt2026.3.26/半家长党/福瑞控/arc phi 冰与火 战雷/见证退避/查成分回fo/恋痛m   小号@lckmtfdesuver2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "ogsa1687497"
+              },
+              {
+                "end": 101,
+                "start": 86,
+                "username": "lckmtfdesuver2"
+              }
+            ]
+          }
+        },
+        "id": "1827958813603102720",
+        "is_identity_verified": false,
+        "location": "-14cm",
+        "most_recent_tweet_id": "2113627521833210150",
+        "name": "Caelia🍥",
+        "pinned_tweet_id": "2092242179679035787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827958813603102720/1773485983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056692984549433344/ErO8uC8v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1839,
+          "following_count": 1611,
+          "like_count": 8516,
+          "listed_count": 1,
+          "media_count": 116,
+          "tweet_count": 3265
+        },
+        "url": "",
+        "username": "lckmtfdesu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-01T12:37:26.000Z",
+        "description": "It from bit \n拒绝鉴证/瞎骂，其他都随意",
+        "id": "1477257510482739202",
+        "is_identity_verified": false,
+        "location": "小区",
+        "most_recent_tweet_id": "2113616353999585746",
+        "name": "终极猎手",
+        "pinned_tweet_id": "2102081396550566000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1477257510482739202/1792751420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102073574039363584/kP27VcLQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 451,
+          "following_count": 741,
+          "like_count": 44884,
+          "listed_count": 2,
+          "media_count": 39,
+          "tweet_count": 412
+        },
+        "url": "",
+        "username": "iLoveChinaNNo1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-08T03:16:52.000Z",
+        "description": "17岁在美宾洲男高/德拉无疑是美味的😋/战雷elb🇷🇺/apex/kards/崩/舟/洲/BF/卡丘\n精罗，但是罗斯也是罗，绿罗也是罗，萝卜也是罗（\n蓝标会回fo的，或者私信。鉴证打咩",
+        "id": "1699985068721082368",
+        "is_identity_verified": false,
+        "location": "凡爾登，378號高地陣地，1916",
+        "most_recent_tweet_id": "2113618177301065749",
+        "name": "𝑇𝑦𝑟 𝑉𝑜𝑛 𝑊𝑒𝑙𝑡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1699985068721082368/1772490472",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061669969558147072/IWw1uzlk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2115,
+          "following_count": 599,
+          "like_count": 16258,
+          "listed_count": 5,
+          "media_count": 1895,
+          "tweet_count": 11915
+        },
+        "url": "",
+        "username": "Welt28Xt",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

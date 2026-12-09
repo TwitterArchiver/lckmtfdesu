@@ -1,0 +1,362 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109238321914548224",
+        "3_2109238321864192000"
+      ],
+      "media_source_tweet_id": [
+        "2109238519357202625",
+        "2109238519357202625"
+      ]
+    },
+    "author_id": "1827958813603102720",
+    "conversation_id": "2109329783717011721",
+    "created_at": "2026-10-11T17:06:24.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T18:06:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109329783717011721"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1929798380240465921",
+          "start": 3,
+          "username": "AacerF59616"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6EnOIGMh3y",
+          "end": 94,
+          "expanded_url": "https://x.com/AacerF59616/status/2109238519357202625/photo/1",
+          "media_key": "3_2109238321914548224",
+          "start": 71,
+          "url": "https://t.co/6EnOIGMh3y"
+        },
+        {
+          "display_url": "pic.x.com/6EnOIGMh3y",
+          "end": 94,
+          "expanded_url": "https://x.com/AacerF59616/status/2109238519357202625/photo/1",
+          "media_key": "3_2109238321864192000",
+          "start": 71,
+          "url": "https://t.co/6EnOIGMh3y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109329783717011721",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109238321914548224"
+      },
+      {
+        "media_key": "3_2109238321864192000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109238519357202625",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AacerF59616: 放心，我们不会用您的任何隐私去训练模型，也不会让模型去追杀您。在模型杀掉您后，我们不会帮模型处理您的尸体。 https://t.co/6EnOIGMh3y"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2109238321914548224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWFFBxbkAADJe0.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2109238321864192000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWFFBlbMAAmmNV.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109238321914548224",
+            "3_2109238321864192000"
+          ],
+          "media_source_tweet_id": [
+            "2109238519357202625",
+            "2109238519357202625"
+          ]
+        },
+        "author_id": "1827958813603102720",
+        "conversation_id": "2109329783717011721",
+        "created_at": "2026-10-11T17:06:24.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T18:06:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109329783717011721"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1929798380240465921",
+              "start": 3,
+              "username": "AacerF59616"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6EnOIGMh3y",
+              "end": 94,
+              "expanded_url": "https://x.com/AacerF59616/status/2109238519357202625/photo/1",
+              "media_key": "3_2109238321914548224",
+              "start": 71,
+              "url": "https://t.co/6EnOIGMh3y"
+            },
+            {
+              "display_url": "pic.x.com/6EnOIGMh3y",
+              "end": 94,
+              "expanded_url": "https://x.com/AacerF59616/status/2109238519357202625/photo/1",
+              "media_key": "3_2109238321864192000",
+              "start": 71,
+              "url": "https://t.co/6EnOIGMh3y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109329783717011721",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109238321914548224"
+          },
+          {
+            "media_key": "3_2109238321864192000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109238519357202625",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AacerF59616: 放心，我们不会用您的任何隐私去训练模型，也不会让模型去追杀您。在模型杀掉您后，我们不会帮模型处理您的尸体。 https://t.co/6EnOIGMh3y"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109238321914548224",
+            "3_2109238321864192000"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2109238519357202625",
+        "created_at": "2026-10-11T11:03:45.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T12:03:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109238519357202625"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6EnOIGMh3y",
+              "end": 77,
+              "expanded_url": "https://x.com/AacerF59616/status/2109238519357202625/photo/1",
+              "media_key": "3_2109238321914548224",
+              "start": 54,
+              "url": "https://t.co/6EnOIGMh3y"
+            },
+            {
+              "display_url": "pic.x.com/6EnOIGMh3y",
+              "end": 77,
+              "expanded_url": "https://x.com/AacerF59616/status/2109238519357202625/photo/1",
+              "media_key": "3_2109238321864192000",
+              "start": 54,
+              "url": "https://t.co/6EnOIGMh3y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109238519357202625",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109238321914548224"
+          },
+          {
+            "media_key": "3_2109238321864192000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 418,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "放心，我们不会用您的任何隐私去训练模型，也不会让模型去追杀您。在模型杀掉您后，我们不会帮模型处理您的尸体。 https://t.co/6EnOIGMh3y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T06:39:04.000Z",
+        "description": "爱我的好姐（杂）姐（鱼）@ogsa1687497\nmtf/hrt2026.3.26/半家长党/福瑞控/arc phi 冰与火 战雷/见证退避/查成分回fo/恋痛m   小号@lckmtfdesuver2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "ogsa1687497"
+              },
+              {
+                "end": 101,
+                "start": 86,
+                "username": "lckmtfdesuver2"
+              }
+            ]
+          }
+        },
+        "id": "1827958813603102720",
+        "is_identity_verified": false,
+        "location": "-14cm",
+        "most_recent_tweet_id": "2109329783717011721",
+        "name": "Caelia🍥",
+        "pinned_tweet_id": "2092242179679035787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827958813603102720/1773485983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056692984549433344/ErO8uC8v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1828,
+          "following_count": 1596,
+          "like_count": 8348,
+          "listed_count": 2,
+          "media_count": 115,
+          "tweet_count": 3184
+        },
+        "url": "",
+        "username": "lckmtfdesu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2109326622847606841",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3533,
+          "following_count": 1062,
+          "like_count": 8321,
+          "listed_count": 1,
+          "media_count": 747,
+          "tweet_count": 4011
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1827958813603102720",
+    "conversation_id": "2109401542436733137",
+    "created_at": "2026-10-11T22:19:38.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T23:19:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109408610841419967"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2109408610841419967",
+    "in_reply_to_user_id": "1827958813603102720",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {},
+      "text": "五、\n由于身体原因，初中，我搬到了竞争压力更小的郊区。那时我没有半点恐惧，乃至有些期待这种＂从零开始＂的生活。但是，开学第一天，我便领教了一下，什么叫做＂独在异乡为异客＂。作为一所九年一贯制学校，入学的大多都是小学直升上来的。报到那天，教室里充斥着诸如＂呀！XXX怎么也在！＂这类的惊喜重逢。而我，披着外套，在盛夏的蝉鸣声中，无所适从。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109405764981051509",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "五、"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1827958813603102720",
+        "conversation_id": "2109401542436733137",
+        "created_at": "2026-10-11T22:19:38.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T23:19:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109408610841419967"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109408610841419967",
+        "in_reply_to_user_id": "1827958813603102720",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {},
+          "text": "五、\n由于身体原因，初中，我搬到了竞争压力更小的郊区。那时我没有半点恐惧，乃至有些期待这种＂从零开始＂的生活。但是，开学第一天，我便领教了一下，什么叫做＂独在异乡为异客＂。作为一所九年一贯制学校，入学的大多都是小学直升上来的。报到那天，教室里充斥着诸如＂呀！XXX怎么也在！＂这类的惊喜重逢。而我，披着外套，在盛夏的蝉鸣声中，无所适从。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109405764981051509",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "五、"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1827958813603102720",
+        "conversation_id": "2109401542436733137",
+        "created_at": "2026-10-11T22:08:19.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T23:08:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109405764981051509"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109405764981051509",
+        "in_reply_to_user_id": "1827958813603102720",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109404170663141741",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "四、\n接下来的几年……平淡，但是平稳。在那次＂匪夷所思＂的经历后，我被教导要尊重女同学，要爱惜女同学，乃至要敬而远之。这三个词，将会笼罩我接下来的十年，直到我重新审视自己的身份。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T06:39:04.000Z",
+        "description": "爱我的好姐（杂）姐（鱼）@ogsa1687497\nmtf/hrt2026.3.26/半家长党/福瑞控/arc phi 冰与火 战雷/见证退避/查成分回fo/恋痛m   小号@lckmtfdesuver2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 12,
+                "username": "ogsa1687497"
+              },
+              {
+                "end": 101,
+                "start": 86,
+                "username": "lckmtfdesuver2"
+              }
+            ]
+          }
+        },
+        "id": "1827958813603102720",
+        "is_identity_verified": false,
+        "location": "-14cm",
+        "most_recent_tweet_id": "2109408610841419967",
+        "name": "Caelia🍥",
+        "pinned_tweet_id": "2092242179679035787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827958813603102720/1773485983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056692984549433344/ErO8uC8v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1830,
+          "following_count": 1601,
+          "like_count": 8356,
+          "listed_count": 2,
+          "media_count": 115,
+          "tweet_count": 3195
+        },
+        "url": "",
+        "username": "lckmtfdesu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
